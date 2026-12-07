@@ -9,6 +9,10 @@ This PowerBI dashboard is up to date to 2024 and uses data from the US Energy In
 
 ## Workbook Preview:
 ![Workbook Preview](https://github.com/jerrengrimes/Projects/blob/main/US%20Energy%20Landscape%20(PowerBI)/Capture1.PNG)
+![Workbook Preview](https://github.com/jerrengrimes/Projects/blob/main/US%20Energy%20Landscape%20(PowerBI)/Capture2.PNG)
+![Workbook Preview](https://github.com/jerrengrimes/Projects/blob/main/US%20Energy%20Landscape%20(PowerBI)/Capture4.PNG)
+![Workbook Preview](https://github.com/jerrengrimes/Projects/blob/main/US%20Energy%20Landscape%20(PowerBI)/Capture5.PNG)
+![Workbook Preview](https://github.com/jerrengrimes/Projects/blob/main/US%20Energy%20Landscape%20(PowerBI)/Capture7.PNG)
 
 
 
